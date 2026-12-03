@@ -1,25 +1,25 @@
 class Irkless < Formula
   desc "Desktop-class GTD task manager for the terminal: a fullscreen TUI todo list, action list and project manager"
   homepage "https://www.irkless.com/family/cli/"
-  version "0.2.0"
+  version "0.2.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/horizonware/irkless-cli/releases/download/0.2.0/irkless-aarch64-apple-darwin.tar.xz"
-      sha256 "f3271cd3ee24064e460d6a440ddfe36ae05869a074b47948b7d26a0b6f7e46f5"
+      url "https://github.com/horizonware/irkless-cli/releases/download/0.2.1/irkless-aarch64-apple-darwin.tar.xz"
+      sha256 "e3ec8cfdd249d6476d2be560cb994a9615febece247b0f58bd2074e5c451015d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/horizonware/irkless-cli/releases/download/0.2.0/irkless-x86_64-apple-darwin.tar.xz"
-      sha256 "c809b97dce4bdd1806172db573f9b71b73187697c38f5fabb699b9b96a5e2dbf"
+      url "https://github.com/horizonware/irkless-cli/releases/download/0.2.1/irkless-x86_64-apple-darwin.tar.xz"
+      sha256 "1e46d10b6ecff623fe7345c928c7ed2dfd806cf63fb92662f96e8bba51a6ce41"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/horizonware/irkless-cli/releases/download/0.2.0/irkless-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "b43b563ef24944999d082e22eb4234e4a5811e427c8249faca881e72a2b38085"
+      url "https://github.com/horizonware/irkless-cli/releases/download/0.2.1/irkless-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "9a5e958e8d6d7124d9bf7f9f69de6b8cc5a0894edda2fc959e3d586e44138593"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/horizonware/irkless-cli/releases/download/0.2.0/irkless-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "d142e5afc36d5b0e374ab286e04ee472b190d364813afc1fe6887b8f8b03f1d9"
+      url "https://github.com/horizonware/irkless-cli/releases/download/0.2.1/irkless-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "2a44b47b1f0c3b5df352aafb00896a77a1384ca685c11c48a4657d2a73ad207e"
     end
   end
   license "Apache-2.0"
@@ -28,6 +28,7 @@ class Irkless < Formula
     "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
     "x86_64-apple-darwin":       {},
+    "x86_64-pc-windows-gnu":     {},
     "x86_64-unknown-linux-gnu":  {},
   }.freeze
 
