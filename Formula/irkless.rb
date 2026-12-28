@@ -1,25 +1,25 @@
 class Irkless < Formula
   desc "Desktop-class GTD task manager for the terminal: a fullscreen TUI todo list, action list and project manager"
   homepage "https://www.irkless.com/family/cli/"
-  version "0.2.1"
+  version "0.3.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/horizonware/irkless-cli/releases/download/0.2.1/irkless-aarch64-apple-darwin.tar.xz"
-      sha256 "e3ec8cfdd249d6476d2be560cb994a9615febece247b0f58bd2074e5c451015d"
+      url "https://github.com/horizonware/irkless-cli/releases/download/0.3.0/irkless-aarch64-apple-darwin.tar.xz"
+      sha256 "c333e4ac794b8f9e65ff12aa34034e20baa06df65e9d8050ccd80a46b6e04d42"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/horizonware/irkless-cli/releases/download/0.2.1/irkless-x86_64-apple-darwin.tar.xz"
-      sha256 "1e46d10b6ecff623fe7345c928c7ed2dfd806cf63fb92662f96e8bba51a6ce41"
+      url "https://github.com/horizonware/irkless-cli/releases/download/0.3.0/irkless-x86_64-apple-darwin.tar.xz"
+      sha256 "842cb5d94d4889b4da19d0ed813f82569ac73947ca96337a79b4b5ea9ae589af"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/horizonware/irkless-cli/releases/download/0.2.1/irkless-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "9a5e958e8d6d7124d9bf7f9f69de6b8cc5a0894edda2fc959e3d586e44138593"
+      url "https://github.com/horizonware/irkless-cli/releases/download/0.3.0/irkless-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "191ce406013d9d01d4b6799b3ad14cf275e51213a41f6b359efe4642b34e27e7"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/horizonware/irkless-cli/releases/download/0.2.1/irkless-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "2a44b47b1f0c3b5df352aafb00896a77a1384ca685c11c48a4657d2a73ad207e"
+      url "https://github.com/horizonware/irkless-cli/releases/download/0.3.0/irkless-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "c4726489b6b6454625c15797cce268481116d4eb39938a03f36b619752932a3f"
     end
   end
   license "Apache-2.0"
